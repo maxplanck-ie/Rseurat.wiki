@@ -10,7 +10,7 @@ Stuff that we'd need to have covered in previous courses (Rintro, Rdeseq2):
 - Working with S4 classes & methods (we'll use a lot of these: [seurat-object](https://mojaveazure.github.io/seurat-object/reference/index.html))
 - Theoretical knowledge?
   - Dimensional reduction (PCA, tSNE, UMAP)
-  - Clustering (kNN)
+  - Clustering (JackStraw, KNN, k-means)
   - Enrichment, and its variations. (Odds ratio, GSEA, Pathway Analysis.)
 
 ## To Decide
