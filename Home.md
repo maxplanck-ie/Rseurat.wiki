@@ -1,12 +1,20 @@
 > Dates: 22-25.05.2023
 
+## Conceptual dependencies
+
+Stuff that we'd need to have covered in previous courses (Rintro, Rdeseq2):
+
+- [Futureverse](https://futureverse.org/), [seurat vignette we won't cover](https://satijalab.org/seurat/articles/future_vignette.html)
+
 ## To Decide
 
 - dataset - 1 or 2? 10X ideally
-  - 10x PBMC ‘default’ and ‘small’ (both bundled with Seurat)
+  - 10x PBMC ‘4k’ and ‘4k_small’ (both bundled with Seurat)
+    - [official site with other Ks](https://www.10xgenomics.com/resources/datasets?menu%5Bproducts.name%5D=Single%20Cell%20Gene%20Expression&query=&page=1&configure%5Bfacets%5D%5B0%5D=chemistryVersionAndThroughput&configure%5Bfacets%5D%5B1%5D=pipeline.version&configure%5BhitsPerPage%5D=500&configure%5BmaxValuesPerFacet%5D=1000)
   - Integration (ATAC, Spatial, etc)
     - See: [SingleCellMultiModal](https://bioconductor.org/packages/release/data/experiment/vignettes/SingleCellMultiModal/inst/doc/scMultiome.html), this package has several vignettes, each dedicated to a different dataset
     - Another one: [WeberDivechaLCdata](https://bioconductor.org/packages/release/data/experiment/vignettes/WeberDivechaLCdata/inst/doc/WeberDivechaLCdata.html)
+- Are we covering any external functionality? [see wrappers](https://github.com/satijalab/seurat-wrappers)
 
 ## Outline
 
@@ -25,6 +33,7 @@
 - Integration (batch effects correction)
   - Harmony, kBET
   - [sctransform](https://satijalab.org/seurat/articles/sctransform_v2_vignette.html)
+  - maybe it's worth generating a pooled dataset like [this](https://satijalab.org/seurat/articles/merge_vignette.html)
 
 ### Day3
 
@@ -39,7 +48,9 @@ https://www.singlecellcourse.org/scrna-seq-dataset-integration.html
 - Pseudotime and trajectory analysis
 
 
+***
 
-#### Left out?
+## Left out?
+
 - Spatial transcriptomics
 - Velocity
