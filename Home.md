@@ -11,6 +11,7 @@ Stuff that we'd need to have covered in previous courses (Rintro, Rdeseq2):
 - Theoretical knowledge?
   - Dimensional reduction (PCA, tSNE, UMAP)
   - Clustering (kNN)
+  - Enrichment, and its variations. (Odds ratio, GSEA, Pathway Analysis.)
 
 ## To Decide
 
