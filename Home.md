@@ -6,7 +6,7 @@ Stuff that we'd need to have covered in previous courses (Rintro, Rdeseq2):
 
 - ggplot2 & tidyverse
   - [patchwork](https://patchwork.data-imaginist.com/#basic-example), with the conceptual idea of infix operator represented as plus sign being defined for different classes...
-- [Futureverse](https://futureverse.org/)'s `future.apply()` ([relevant seurat vignette](https://satijalab.org/seurat/articles/future_vignette.html))
+- [Futureverse](https://futureverse.org/)'s `future.apply()` with plan 'multicore' ([relevant seurat vignette](https://satijalab.org/seurat/articles/future_vignette.html))
 - Working with S4 classes & methods (we'll use a lot of these: [seurat-object](https://mojaveazure.github.io/seurat-object/reference/index.html))
 - Theoretical knowledge?
   - Dimensional reduction (PCA, tSNE, UMAP)
