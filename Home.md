@@ -15,6 +15,7 @@ Stuff that we'd need to have covered in previous courses (Rintro, Rdeseq2):
     - See: [SingleCellMultiModal](https://bioconductor.org/packages/release/data/experiment/vignettes/SingleCellMultiModal/inst/doc/scMultiome.html), this package has several vignettes, each dedicated to a different dataset
     - Another one: [WeberDivechaLCdata](https://bioconductor.org/packages/release/data/experiment/vignettes/WeberDivechaLCdata/inst/doc/WeberDivechaLCdata.html)
 - Are we covering any external functionality? [see wrappers](https://github.com/satijalab/seurat-wrappers)
+- How much can we cover seurat-object [S4 class & methods](https://mojaveazure.github.io/seurat-object/reference/index.html)
 
 ## Outline
 
