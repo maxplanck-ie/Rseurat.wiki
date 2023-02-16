@@ -4,11 +4,13 @@
 
 Stuff that we'd need to have covered in previous courses (Rintro, Rdeseq2):
 
-- ggplot2, tidyverse, and [patchwork](https://patchwork.data-imaginist.com/#basic-example)
-- [Futureverse](https://futureverse.org/), [seurat vignette we won't cover](https://satijalab.org/seurat/articles/future_vignette.html)
+- ggplot2 & tidyverse
+  - [patchwork](https://patchwork.data-imaginist.com/#basic-example), with the conceptual idea of infix operator represented as plus sign being defined for different classes...
+- [Futureverse](https://futureverse.org/) ([relevant seurat vignette](https://satijalab.org/seurat/articles/future_vignette.html))
 - Working with S4 classes & methods (we'll use a lot of these: [seurat-object](https://mojaveazure.github.io/seurat-object/reference/index.html))
-- Dimensional reduction (PCA, tSNE, UMAP) ?
-- Clustering theory (kNN) ?
+- Theoretical knowledge?
+  - Dimensional reduction (PCA, tSNE, UMAP)
+  - Clustering (kNN)
 
 ## To Decide
 
