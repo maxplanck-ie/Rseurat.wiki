@@ -1,5 +1,6 @@
 > Dates: 22-25.05.2023
 
+<!--
 ## Conceptual dependencies
 
 Stuff that we'd need to have covered in previous courses (Rintro, Rdeseq2):
@@ -12,7 +13,45 @@ Stuff that we'd need to have covered in previous courses (Rintro, Rdeseq2):
   - Dimensional reduction (PCA, tSNE, UMAP)
   - Clustering (JackStraw, KNN, k-means)
   - Enrichment, and its variations. (Odds ratio, GSEA, Pathway Analysis.)
+-->
 
+## Outline
+
+### Day1 - Adrian
+
+- Sequencing Protocols
+- Import data
+  - Read10X
+- Basic QC
+  - iSEE and/ or scCustomize
+  - shiny brushedplot
+- Normalization
+- Clustering + cluster QC
+
+### Day2 - Adrian
+
+- Embedding
+- Enrichment (w/ PCA)
+- DE (w/ DESeq2 + MAST)
+  - Differential Expression
+  - Use some rather high threshold to speed-up; [this](https://www.singlecellcourse.org/scrna-seq-dataset-integration.html)
+- Enrichment (w/ DE)
+
+### Day3 - Katarzyna
+
+- Integration (batch effects correction)
+  - Harmony, kBET
+  - [sctransform](https://satijalab.org/seurat/articles/sctransform_v2_vignette.html)
+  - maybe it's worth generating a pooled dataset like [this](https://satijalab.org/seurat/articles/merge_vignette.html)
+- Cell annotation
+  - See [this](https://www.singlecellcourse.org/single-cell-rna-seq-analysis-using-seurat.html#cell-type-annotation-using-singler)
+
+### Day4 - Katarzyna
+
+- extras from Day3
+- Pseudotime and trajectory analysis
+
+<!--
 ## To Decide
 
 - dataset - 1 or 2? 10X ideally
@@ -23,42 +62,9 @@ Stuff that we'd need to have covered in previous courses (Rintro, Rdeseq2):
     - Another one: [WeberDivechaLCdata](https://bioconductor.org/packages/release/data/experiment/vignettes/WeberDivechaLCdata/inst/doc/WeberDivechaLCdata.html)
 - Are we covering any external functionality? [see wrappers](https://github.com/satijalab/seurat-wrappers)
 
-## Outline
-
-### Day1 - Adrian
-
-- Import data
-  - Read10X
-- Basic QC
-  - iSEE and/ or scCustomize
-  - shiny brushedplot
-- Normalization
-- Clustering + cluster QC
-
-### Day2 - Katarzyna
-
-- Embedding
-- Integration (batch effects correction)
-  - Harmony, kBET
-  - [sctransform](https://satijalab.org/seurat/articles/sctransform_v2_vignette.html)
-  - maybe it's worth generating a pooled dataset like [this](https://satijalab.org/seurat/articles/merge_vignette.html)
-
-### Day3
-
-- Cell annotation
-  - See [this](https://www.singlecellcourse.org/single-cell-rna-seq-analysis-using-seurat.html#cell-type-annotation-using-singler)
-- Differential Expression
-  - Use some rather high threshold to speed-up
-https://www.singlecellcourse.org/scrna-seq-dataset-integration.html 
-
-### Day4
-
-- Pseudotime and trajectory analysis
-
-
-***
-
 ## Left out?
 
+- SeuratWrappers
 - Spatial transcriptomics
 - Velocity
+-->
