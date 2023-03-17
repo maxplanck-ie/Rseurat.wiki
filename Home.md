@@ -41,14 +41,12 @@ Stuff that we'd need to have covered in previous courses (Rintro, Rdeseq2):
 
 - Integration (batch effects correction)
   - Harmony, kBET
-  - [sctransform](https://satijalab.org/seurat/articles/sctransform_v2_vignette.html)
-  - maybe it's worth generating a pooled dataset like [this](https://satijalab.org/seurat/articles/merge_vignette.html)
-- Cell annotation
-  - See [this](https://www.singlecellcourse.org/single-cell-rna-seq-analysis-using-seurat.html#cell-type-annotation-using-singler)
+- [SCTransform](https://satijalab.org/seurat/articles/sctransform_v2_vignette.html) + Integration + DGE
 
 ### Day4 - Katarzyna
 
-- extras from Day3
+- Cell annotation
+  - See [this](https://www.singlecellcourse.org/single-cell-rna-seq-analysis-using-seurat.html#cell-type-annotation-using-singler)
 - Pseudotime and trajectory analysis
 
 <!--
