@@ -13,7 +13,7 @@ Stuff that we'd need to have covered in previous courses (Rintro, Rdeseq2):
   - Dimensional reduction (PCA, tSNE, UMAP)
   - Clustering (JackStraw, KNN, k-means)
   - Enrichment, and its variations. (Odds ratio, GSEA, Pathway Analysis.)
--->
+
 
 ## Outline
 
@@ -49,7 +49,7 @@ Stuff that we'd need to have covered in previous courses (Rintro, Rdeseq2):
   - See [this](https://www.singlecellcourse.org/single-cell-rna-seq-analysis-using-seurat.html#cell-type-annotation-using-singler)
 - Pseudotime and trajectory analysis
 
-<!--
+
 ## To Decide
 
 - dataset - 1 or 2? 10X ideally
