@@ -2,7 +2,7 @@
 
 ## Answers to Polls
 
-### Day 1
+### 14_FirstSteps
 
 * How many genes and cells does this dataset have?
 dim(pbmc.data)
@@ -46,6 +46,23 @@ k.param = 20
 * How many clusters did we find?
 pbmc$seurat_clusters %>% unique() %>% length()
 9
+
+### 16_UMAP
+
+* Is t-SNE affected by the seed?
+Yes. And there's always one seed set because the algorithm is stochastic (the S in SNE!).
+
+* (perplexity constraint) Is nrow(X) the number of genes or cells?
+nrow(X) is the number of cells ("observations" in the data matrix are in rows.) Meanwhile, each column of the data matrix is a variable (gene).
+
+* Is UMAP affected more than t-SNE by the seed?
+t-SNE is more sensitive. UMAP emphasis on global structure helps (a lot.)
+
+* Would decreasing the number of PCs fed to the UMAP algorithm change our visualization? Would you say the results are 'better'?
+Yes, and it’s better with few PCs. That's why we look for a "sweet" spot with Elbow or JackStraw. The variability in each PC is a mixed proportion (not always 1:1) of relevant, biological variability or technical variability.
+
+* Could you have the UMAP projection onto 3 axes instead of 2?
+All answers are correct, except for "no".
 
 ### Day 2
 
