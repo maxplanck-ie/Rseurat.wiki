@@ -95,11 +95,7 @@ Any test, against the remaining clusters
 
 ### Day 4
 
-* paste question here
-
-
-
-
+https://raw.githubusercontent.com/maxplanck-ie/Rseurat/2c6b71ebee73938a03f4287169b25721d87f9845/rmd/41_BrainIntegration_solutions.Rmd
 
 
 -->
