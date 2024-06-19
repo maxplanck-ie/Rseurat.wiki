@@ -79,8 +79,11 @@ The first option is incorrect in the context of single cell data and seurat proc
 Yeah. There's a bit of chicken-and-egg problem... but that's just how it is.
 
 * Which marker gene is the most expressed in cluster 1 when comparing it to cluster 2?
+ markers1v2 [max(markers1v2$avg_log2FC), ]
+- LST1 
 
 * What would happen if we used `ident.1 = 2`, and `ident.2 = 1` instead?
+- The differences will be at Direction of Fold Changes: The log fold changes will have opposite signs. Genes upregulated in cluster 1 compared to cluster 2 in the first analysis will be downregulated in cluster 2 compared to cluster 1 in the second analysis, and vice versa. Hence, the interpretation of results will change.
 
 * How would you extract the 'gene signature' of a given cluster? By DE testing with…
 Any test, against the remaining clusters
