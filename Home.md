@@ -119,11 +119,11 @@ Any test, against the remaining clusters
 - 
 
 * What amount of standard deviation does PC1 explain after sc-transform?
-- Stdev(ctrlt$data)
+- Stdev(ctrl) or ctrl@reductions$pca@stdev
 - 12.85
 
 * What amount of standard deviation does the first PC explain after applying sc-transform to the stimulated dataset?
-- stim@reductions$pca@stdev
+- Stdev(stim) or stim@reductions$pca@stdev
 - 14.58
 
 
