@@ -88,6 +88,7 @@ Yeah. There's a bit of chicken-and-egg problem... but that's just how it is.
 * How would you extract the 'gene signature' of a given cluster? By DE testing with…
 Any test, against the remaining clusters
 
+## GO analysis
 
 * Understand the format and interpret the output result.1.
 - Look at result.1
@@ -98,11 +99,32 @@ Any test, against the remaining clusters
 * Would you get the same result if you changed the number of marker genes in the input? Try it out.
 - No. Changing the number of marker genes input for GO analysis will likely change the results. It can affect the identified GO terms' specificity, statistical significance, and overall biological interpretation.
 
+## Batch Effects:
+* Which sequencing technologies are retained in the subset dataset?
+- unique(panc_sub@meta.data$tech)
+- "celseq", "celseq2", and "smartseq2"
+
+* How many cells were sequenced in each experiment?
+- celseq (n = 335) , celseq2(n = 761), and smartseq2( n = 789)
+
+* What is the name of the top DE gene?
+- "LRRC75A-AS1", "LOC284889", "PDIA3P1", "HNRNPDL", "SMDT1", "PIGY+PYURF", "RPS14P3", "UQCC2", "CTSL", "LINC01420" 
+
+* What is the new assay called?
+- "integrated"
+
 ### Day 3
 
-* paste question here
+* Which cell population has the highest total counts?
+- 
 
+* What amount of standard deviation does PC1 explain after sc-transform?
+- Stdev(ctrlt$data)
+- 12.85
 
+* What amount of standard deviation does the first PC explain after applying sc-transform to the stimulated dataset?
+- stim@reductions$pca@stdev
+- 14.58
 
 
 
