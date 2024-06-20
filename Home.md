@@ -88,6 +88,16 @@ Yeah. There's a bit of chicken-and-egg problem... but that's just how it is.
 * How would you extract the 'gene signature' of a given cluster? By DE testing with…
 Any test, against the remaining clusters
 
+
+* Understand the format and interpret the output result.1.
+- Look at result.1
+
+* What is the most significantly enriched molecular function? which genes are the base for it?
+- MHC Class II Protein Complex Binding (GO:0023026) represents the most significantly enriched molecular function. Genes involved are HLA-DMA;HLA-DRB5;HLA-DQA1;HLA-DRB1;HLA-DPA1
+
+* Would you get the same result if you changed the number of marker genes in the input? Try it out.
+- No. Changing the number of marker genes input for GO analysis will likely change the results. It can affect the identified GO terms' specificity, statistical significance, and overall biological interpretation.
+
 ### Day 3
 
 * paste question here
