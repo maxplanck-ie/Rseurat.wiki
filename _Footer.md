@@ -1,1 +1,1 @@
-This wiki is not empty, we have hidden content inside an HTML comment. Click button with text `EDIT` in the top left corner!   ........ (not this pencil --->)
+This wiki is not empty, we have hidden content inside an HTML comment. Click button with text `EDIT` in the top right corner!   ........ (not this pencil --->)
