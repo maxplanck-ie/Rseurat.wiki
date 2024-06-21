@@ -83,7 +83,8 @@ Yeah. There's a bit of chicken-and-egg problem... but that's just how it is.
 - S100A12 
 
 * What would happen if we used `ident.1 = 2`, and `ident.2 = 1` instead?
-- The differences will be at Direction of Fold Changes: The log fold changes will have opposite signs. Genes upregulated in cluster 1 compared to cluster 2 in the first analysis will be downregulated in cluster 2 compared to cluster 1 in the second analysis, and vice versa. Hence, the interpretation of results will change.
+- Average log2 Fold Change sign would swap (FC * -1)
+- Explanation: The differences will be at Direction of Fold Changes: The log fold changes will have opposite signs. Genes upregulated in cluster 1 compared to cluster 2 in the first analysis will be downregulated in cluster 2 compared to cluster 1 in the second analysis, and vice versa. Hence, the interpretation of results will change.
 
 * How would you extract the 'gene signature' of a given cluster? By DE testing with…
 Any test, against the remaining clusters
