@@ -117,7 +117,9 @@ Any test, against the remaining clusters
 ### Day 3
 
 * Which cell population has the highest total counts?
-- 
+- FetchData(ctrl, vars = c("seurat_annotations", "nCount_RNA")) %>% group_by(seurat_annotations) %>% summarize(total_counts = sum(nCount_RNA)) %>% arrange(desc(total_counts))
+- CD14 Mono
+
 
 * What amount of standard deviation does PC1 explain after sc-transform?
 - Stdev(ctrl) or ctrl@reductions$pca@stdev
