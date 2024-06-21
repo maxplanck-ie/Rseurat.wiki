@@ -55,7 +55,7 @@ pbmc$seurat_clusters %>% unique() %>% length()
 - nrow(X) is the number of cells ("observations" in the data matrix are in rows.) Meanwhile, each column of the data matrix is a variable (gene).
 
 * Is UMAP affected more than t-SNE by the seed?
-- t-SNE is more sensitive. UMAP emphasis on global structure helps (a lot.)
+- t-SNE is more sensitive. UMAP's emphasis on global structure helps (a lot.)
 
 * Would decreasing the number of PCs fed to the UMAP algorithm change our visualization? Would you say the results are 'better'?
 - Yes, and it’s better with few PCs. That's why we look for a "sweet" spot with Elbow or JackStraw. The variability in each PC is a mixed proportion (not always 1:1) of relevant, biological variability or technical variability.
