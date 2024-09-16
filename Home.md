@@ -65,16 +65,6 @@ pbmc$seurat_clusters %>% unique() %>% length()
 
 ### 21_DE
 
-* What would happen if we ran `FindVariableFeatures` after `ScaleData`?
-- Nothing, the resulting list of genes would be the same. Data scaling is important for ML (e.g. dim reduc); the method(s) to finding variable features are more akin to 'classic' statistical modelling techniques (e.g. regression).
-
-* What would happen if we skip `ScaleData`? Would PCA be affected?
-- The resulting PCA has biases introduced by the absolute values of our count matrix. Genes with higher counts would rule the components, even if their variability is not big.
-
-* Would it be any difference if we ran `FindNeighbors` and `FindClusters` but only after UMAP?
-Depends! If we wanted to FindNeighbors using reduction='umap'.
-The first option is incorrect in the context of single cell data and seurat processing pipeline.
-
 * Given that genes used for clustering are the same genes tested for differential expression, Would you interpret the (adjusted) p-values without concerns?
 Yeah. There's a bit of chicken-and-egg problem... but that's just how it is.
 
