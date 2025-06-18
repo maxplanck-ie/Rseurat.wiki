@@ -66,7 +66,16 @@ pbmc$seurat_clusters %>% unique() %>% length()
 ### 21_DE
 
 * Given that genes used for clustering are the same genes tested for differential expression, Would you interpret the (adjusted) p-values without concerns?
-Yeah. There's a bit of chicken-and-egg problem... but that's just how it is.
+
+--> Using the same genes for clustering and differential expression testing introduces statistical bias — a form of "double dipping" (also called "circular analysis".
+What’s the problem exactly?
+When you: 1. Select highly variable genes (HVGs) to cluster cells and 2. Then test those same genes for differential expression across clusters: You inflate the significance of DE results means it appears more significant than it actually is, because:
+1. Those genes already showed strong variability — that’s why they helped define the clusters.
+2. So finding them "differentially expressed" isn't surprising.
+3. The resulting p-values are overly optimistic (too small), and may overstate statistical evidence.
+
+It’s like forming student groups based on height and then doing a t-test to "discover" that some groups differ in height. Actually,you created that difference.
+
 
 * Which marker gene is the most expressed in cluster 1 when comparing it to cluster 2?
  markers1v2 [max(markers1v2$avg_log2FC), ]
